@@ -45,3 +45,5 @@ Versione online delle Lezioni (Lxx)  e delle Esercitazioni in Laboratorio (Exx)
 * L08  - Equazioni e Minimizzazione [slides](slides/L08_Equazioni_e_Minimizzazione.pdf) [notebook](notebooks/lezioni/L08_Equazioni_Minimizzazione.ipynb)
   * [E08 - Equazioni e Minimizzazione](notebooks/esercitazioni/E07_Equazioni_Minimizzazione.ipynb)
 
+* L09 - Equazioni Differneziali [slides](lezioni/L09_Equazioni_Differenziali.pdf) [notebook](lezioni/L09_EquazioniDifferenziali.ipynb)
+
