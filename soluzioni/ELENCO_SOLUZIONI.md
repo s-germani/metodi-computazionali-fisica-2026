@@ -27,4 +27,6 @@
 * Cartella [E08](E08) ( Esercitazione  - Equazioni Minimizzazione ): 
   * `jpsimass_fit.py` : script python per il fit della massa invariante della J/psi
 
-
+* Cartella [E09](E09) ( Esercitazione  - Equazioni Differenziali ): 
+  * `oscillatore_forzato.py`  : script python per la soluzione dell'equazione differenziale dell'oscillatore forzato
+  

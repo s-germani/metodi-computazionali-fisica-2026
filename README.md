@@ -43,7 +43,7 @@ Versione online delle Lezioni (Lxx)  e delle Esercitazioni in Laboratorio (Exx)
   * [E07 - Integrazione e Derivazione](esercitazioni/E07_Integrazione_e_Derivazione.ipynb)
 
 * L08  - Equazioni e Minimizzazione [slides](slides/L08_Equazioni_e_Minimizzazione.pdf) [notebook](notebooks/lezioni/L08_Equazioni_Minimizzazione.ipynb)
-  * [E08 - Equazioni e Minimizzazione](notebooks/esercitazioni/E07_Equazioni_Minimizzazione.ipynb)
+  * [E08 - Equazioni e Minimizzazione](esercitazioni/E08_Equazioni_Minimizzazione.ipynb)
 
 * L09 - Equazioni Differneziali [slides](lezioni/L09_Equazioni_Differenziali.pdf) [notebook](lezioni/L09_EquazioniDifferenziali.ipynb)
-
+  * [E09 - Equazioni Differenziali](esercitazioni/E09_EquazioniDifferenziali.ipynb)
