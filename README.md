@@ -47,3 +47,6 @@ Versione online delle Lezioni (Lxx)  e delle Esercitazioni in Laboratorio (Exx)
 
 * L09 - Equazioni Differneziali [slides](lezioni/L09_Equazioni_Differenziali.pdf) [notebook](lezioni/L09_EquazioniDifferenziali.ipynb)
   * [E09 - Equazioni Differenziali](esercitazioni/E09_EquazioniDifferenziali.ipynb)
+
+* L10 - Trasformate di Fourier [slides](lezioni/lezioni/L10_TrasformateFourier.pdf) [notebook](lezioni/L10_TrasformateFourier.ipynb)
+  * [E10 - Trasformate di Fourier](esercitazioni/E09_TrasformateFourier.ipynb)
