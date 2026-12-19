@@ -29,4 +29,7 @@
 
 * Cartella [E09](E09) ( Esercitazione  - Equazioni Differenziali ): 
   * `oscillatore_forzato.py`  : script python per la soluzione dell'equazione differenziale dell'oscillatore forzato
-  
+
+* Cartella   [E10](E10) ( Esercitazione  - Trasformate di Fourier ):
+  * `noise_fft.py`       :  script python per l'analisi di Fourier dei vari tipi di rumore
+
